@@ -57,23 +57,23 @@
 
   <rect x="280" y="48" width="220" height="54" rx="8" class="box" />
   <text x="390" y="72" text-anchor="middle" class="lbl">Image Forensics</text>
-  <text x="390" y="88" text-anchor="middle" class="sub">ELA · ORB+RANSAC · Blur</text>
+  <text x="390" y="88" text-anchor="middle" class="sub">ELA · ORB+RANSAC · EXIF</text>
 
   <rect x="280" y="113" width="220" height="54" rx="8" class="box" />
   <text x="390" y="137" text-anchor="middle" class="lbl">OCR &amp; Checksums</text>
-  <text x="390" y="153" text-anchor="middle" class="sub">EasyOCR · MRZ · Verhoeff</text>
+  <text x="390" y="153" text-anchor="middle" class="sub">EasyOCR · Tesseract · MRZ</text>
 
   <rect x="280" y="178" width="220" height="54" rx="8" class="box" />
   <text x="390" y="202" text-anchor="middle" class="lbl">Identity Integrity</text>
-  <text x="390" y="218" text-anchor="middle" class="sub">Cross-Field Validation</text>
+  <text x="390" y="218" text-anchor="middle" class="sub">Verhoeff · Cross-Field</text>
 
   <rect x="595" y="102" width="170" height="76" rx="8" class="box-accent" />
   <text x="680" y="132" text-anchor="middle" class="lbl">Evidence Fusion</text>
-  <text x="680" y="150" text-anchor="middle" class="sub">Hierarchical Risk</text>
-  <text x="680" y="164" text-anchor="middle" class="sub">Calibration</text>
+  <text x="680" y="150" text-anchor="middle" class="sub">Rule-Based Risk</text>
+  <text x="680" y="164" text-anchor="middle" class="sub">Explainable Score</text>
 
   <rect x="810" y="102" width="118" height="76" rx="8" class="box-out" />
   <text x="869" y="132" text-anchor="middle" class="lbl">Audit JSON</text>
   <text x="869" y="150" text-anchor="middle" class="sub">Risk Score</text>
-  <text x="869" y="164" text-anchor="middle" class="sub">179 Tests</text>
+  <text x="869" y="164" text-anchor="middle" class="sub">90 Tests</text>
 </svg>
