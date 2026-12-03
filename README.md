@@ -1,20 +1,6 @@
 <div align="center">
-  <!-- <img src="./abhinav_github_banner_v2.png" width="100%" alt="Abhinav Anand — AI/ML Engineer Banner" /> -->
-  <br />
-  <a href="https://linkedin.com/in/abhinav-anand-865926300">
-    <img src="./profile-portrait.png" width="128" height="128" alt="Abhinav Anand" />
-  </a>
-
-  <h1>Abhinav Anand</h1>
-  <h3>AI/ML Engineer · Computer Vision · Generative AI · Production ML Systems</h3>
-
-  <p>
-    <em>Designing end-to-end machine learning systems—from forensic vision and biometric embeddings to resilient, containerized inference APIs.</em>
-  </p>
-
-  <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2400&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Multimodal+Computer+Vision+%26+Forensics;Production+RAG+%26+Resilient+LLM+Pipelines;Biometric+Embeddings+%26+Explainable+ML;FastAPI+%C2%B7+Docker+%C2%B7+End-to-End+AI+Systems" alt="Technical Focus Areas" />
-  </p>
+  <img src="./neural-banner.svg" width="100%" alt="Abhinav Anand — AI/ML Engineer" />
+  <br /><br />
 
   <p>
     <a href="https://coderabhinavanand.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-00E5FF?style=for-the-badge&labelColor=0D1117" alt="Portfolio" /></a>
@@ -24,11 +10,11 @@
   </p>
 
   <p>
-    <img src="./whoami-card.svg" width="100%" alt="Abhinav Anand — AI Engineer Snapshot" />
+    <img src="./whoami-card.svg" width="100%" alt="Abhinav Anand — AI Engineer Telemetry" />
   </p>
 </div>
 
----
+<img src="./pulse-divider.svg" width="100%" alt="" />
 
 ## ⚡ Engineering Profile
 
@@ -44,7 +30,7 @@ I am a **B.Tech CSE (AI & ML)** undergraduate at **Lovely Professional Universit
 | **Applied ML & Explainability** | Logistic Regression, K-Means, PCA, custom feature pipelines, SHAP attribution | Real-time risk scoring dashboards, segment-level churn analytics |
 | **AI Infrastructure** | Automated API & security testing, input sanitization, schema validation | FastAPI microservices, Docker containers, Supabase (PostgreSQL), CI/CD |
 
----
+<img src="./pulse-divider.svg" width="100%" alt="" />
 
 ## 🚀 Featured Production AI Systems
 
@@ -53,8 +39,12 @@ I am a **B.Tech CSE (AI & ML)** undergraduate at **Lovely Professional Universit
 
 End-to-end forensic verification engine that classifies identity documents across 5 categories (Passports, Visas, National IDs, Driving Licences, Travel Permits) and detects digital tampering with calibrated risk scoring.
 
+<p align="center">
+  <img src="./docushield-arch.svg" width="100%" alt="DocuShield AI Multimodal Architecture" />
+</p>
+
 <details>
-<summary><b>View Architecture, Forensics & Benchmark Details</b></summary>
+<summary><b>View Forensics, Integrity & Benchmark Details</b></summary>
 <br/>
 
 - **Image Forensics:** Combines Error Level Analysis (ELA), ORB + RANSAC copy-move manipulation detection, and Laplacian blur/quality variance.
@@ -130,7 +120,7 @@ Unsupervised customer intelligence platform that clusters purchasing behavior to
 
 </details>
 
----
+<img src="./pulse-divider.svg" width="100%" alt="" />
 
 ## ⚙️ Production AI Architecture Pattern
 
@@ -145,7 +135,7 @@ flowchart LR
     E --> F["Deterministic Fallbacks & Logs"]
 ```
 
----
+<img src="./pulse-divider.svg" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -168,7 +158,7 @@ tooling:        [Git, GitHub, Linux/Bash, VS Code, Pytest]
   <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
 </p>
 
----
+<img src="./pulse-divider.svg" width="100%" alt="" />
 
 ## 🔬 Active R&D Focus
 
@@ -177,7 +167,7 @@ tooling:        [Git, GitHub, Linux/Bash, VS Code, Pytest]
 - **Advanced RAG & Agents:** Implementing hybrid retrieval, cross-encoder rerankers, and fault-tolerant tool-use loops.
 - **Algorithmic Efficiency:** Daily Data Structures & Algorithms optimization in C++.
 
----
+<img src="./pulse-divider.svg" width="100%" alt="" />
 
 ## 📜 Certifications
 
@@ -187,7 +177,7 @@ tooling:        [Git, GitHub, Linux/Bash, VS Code, Pytest]
 | **Introduction to Artificial Intelligence** | Infosys Springboard | Verified |
 | **Machine Learning Foundations** | Course Certification | Verified |
 
----
+<img src="./pulse-divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub Telemetry
 
@@ -204,7 +194,7 @@ tooling:        [Git, GitHub, Linux/Bash, VS Code, Pytest]
   </picture>
 </div>
 
----
+<img src="./pulse-divider.svg" width="100%" alt="" />
 
 ## 🤝 Open to Opportunities
 
