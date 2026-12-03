@@ -1,199 +1,174 @@
-<div align="center">
-
+<div align="center"><!--
+  Replace these optional assets with files committed to this profile repository:
+  assets/ai-engineer-banner.png
+  assets/profile-card.svg
+--><img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B14,45:101B32,100:073B4C&height=190&section=header&text=ABHINAV%20ANAND&fontSize=46&fontColor=F4F7FB&fontAlignY=43&desc=AI%2FML%20ENGINEER%20%7C%20APPLIED%20AI%20%7C%20INTELLIGENT%20SYSTEMS&descSize=14&descAlignY=67&descColor=63D9F5" width="100%" alt="Abhinav Anand — AI/ML Engineer" />
+<a href="https://coderabhinavanand.netlify.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit-0B1220?style=for-the-badge&logo=vercel&logoColor=63D9F5" alt="Portfolio"/>
+</a>
 <a href="https://linkedin.com/in/abhinav-anand-865926300">
-  <img src="./profile-portrait.png" width="130" height="130" alt="Abhinav Anand" />
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
+</a>
+<a href="mailto:abhinavanand9996@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-Contact-0B1220?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
+</a>
+<a href="https://github.com/abhinavbuilds2005">
+  <img src="https://img.shields.io/badge/GITHUB-Explore-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
 </a>
 
-# Abhinav Anand
 
-### AI/ML Engineer in Progress · Computer Vision · NLP · GenAI
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=900&color=63D9F5&center=true&vCenter=true&width=720&lines=Engineering+practical+AI+systems.;From+data+and+models+to+deployed+applications.;Machine+Learning+%7C+Computer+Vision+%7C+AI+Engineering" alt="Typing introduction"/></div>01 / PROFILE
+I'm Abhinav Anand, a Computer Science & Engineering undergraduate specializing in Artificial Intelligence and Machine Learning at Lovely Professional University (2025–2029).
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2600&pause=1200&color=00C9FF&center=true&vCenter=true&width=600&lines=Data+%E2%86%92+Model+%E2%86%92+API+%E2%86%92+Product;Computer+Vision+and+Document+Forensics;LLM+Pipelines+with+Deterministic+Fallbacks;Explainable+Machine+Learning" alt="Technical focus" />
+I enjoy turning AI concepts into working software. My work spans the machine-learning lifecycle: preparing data, building and evaluating models, integrating inference into applications, and engineering the APIs and infrastructure around them.
 
-<p>
-  <a href="https://coderabhinavanand.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-00C9FF?style=for-the-badge&labelColor=0D1117" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/abhinav-anand-865926300"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:abhinavanand9996@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+My engineering interests
+- Applied machine learning and deep learning
+- Computer vision, OCR and document intelligence
+- LLM applications, embeddings and retrieval systems
+- Backend engineering for AI-powered applications
+- Model evaluation, testing and deployment
+I focus on building systems that can be tested, explained and used — not just notebook demonstrations.
 
-<img src="./whoami-card.svg" width="100%" alt="AI engineer snapshot" />
+02 / TECHNICAL DOMAINS
+<table>
+<tr>
+<td width="50%" valign="top">Machine Learning
+Classification · Regression · Clustering · Feature Engineering · Model Evaluation
+Deep Learning
+Neural Networks · CNNs · PyTorch · Representation Learning
+Computer Vision
+OpenCV · OCR Pipelines · Image Forensics · Face & Voice Biometrics
+</td>
+<td width="50%" valign="top">Generative AI & NLP
+LLM Applications · RAG Concepts · Embeddings · Semantic Similarity · spaCy
+AI Engineering
+FastAPI · REST APIs · Docker · Model Serving · Application Integration
+Data & Algorithms
+Python · SQL · PostgreSQL · C++ · Data Structures & Algorithms
+</td>
+</tr>
+</table>03 / SELECTED PROJECTS
+01 — DocuShield AI
+Multimodal Identity Verification & Document Forensics
 
-</div>
+Repository →
 
----
+An identity-document screening system combining OCR, image-forensics techniques and rule-based validation to surface suspicious document evidence for review.
 
-## `whoami`
+What it does
+- Extracts and classifies information from supported identity-document categories.
+- Applies Error Level Analysis and ORB feature matching with RANSAC to examine possible image manipulation.
+- Validates supported identifiers using ICAO MRZ checks and the Aadhaar Verhoeff checksum.
+- Combines text, image and integrity signals into evidence items and risk-oriented outputs.
+Engineering snapshot
+- 179 automated tests reported in the project README.
+- 100% accuracy on a scoped 20-document benchmark (10 authentic and 10 manipulated); this is a small benchmark, not a claim of general real-world accuracy.
+Python FastAPI React EasyOCR OpenCV Docker
+02 — ATS Resume Analyzer
+Resume Evaluation & Semantic Job-Match Analysis
 
-```yaml
-name: Abhinav Anand
-education: B.Tech CSE (AI & ML), Lovely Professional University, 2025-2029
-focus: [Computer Vision, NLP, Generative AI, Applied ML]
-approach: Take ideas past the notebook into APIs and usable interfaces
-open_to: AI/ML engineering internships, applied ML and CV roles, open-source work
-```
+Repository →
 
----
+An application that extracts resume content, evaluates it against a target job description and provides structured feedback on relevance and potential gaps.
 
-## Featured Systems
+What it does
+- Extracts text from PDF and DOCX resumes.
+- Scores multiple dimensions including formatting, keyword relevance, content impact and skill evidence.
+- Uses chunked sentence embeddings to compare resume content with longer job descriptions.
+- Provides an alternative rule-based processing path when the external LLM service is unavailable.
+Python FastAPI spaCy Sentence Transformers Groq PDF Processing
+03 — CreditWise
+Explainable Loan Risk Prediction
 
-| Project | Problem | Core techniques | Links |
-| :--- | :--- | :--- | :--- |
-| **DocuShield AI** | Screening identity documents for forgery | OCR, ELA, ORB + RANSAC, checksums | [Code](https://github.com/abhinavbuilds2005/DocuShield) |
-| **ATS Resume Analyzer** | Resume to job description gap analysis | Embeddings, spaCy, LLM | [Code](https://github.com/abhinavbuilds2005/ATS-RESUME-ANALYZER) |
-| **PresentAI** | Biometric classroom attendance | Face embeddings, voice prints | [Code](https://github.com/abhinavbuilds2005/AI-Powered-Attendance-Platform) |
-| **CreditWise** | Interpretable loan risk scoring | Logistic Regression, SHAP | [Live](https://credishield-one.vercel.app) · [Code](https://github.com/abhinavbuilds2005/credit-wise-loan-system) |
-| **SmartCart** | Customer segmentation and churn | K-Means, PCA | [Code](https://github.com/abhinavbuilds2005/Smartcart-Recommendation-system) |
+Live application → · Repository →
 
----
+A machine-learning application that estimates loan default risk and presents interpretable factors behind its predictions.
 
-### 🔐 DocuShield AI · Multimodal Document Forensics
+What it does
+- Processes applicant data through a reusable preprocessing workflow.
+- Uses Logistic Regression for risk prediction.
+- Uses SHAP explanations to help inspect feature contributions.
+- Presents predictions and risk information through an interactive dashboard.
+Python Scikit-learn Logistic Regression SHAP Streamlit
+04 — PresentAI
+Multimodal Biometric Attendance Platform
 
-`FastAPI` `React 18` `EasyOCR` `OpenCV` `Docker`
+Repository →
 
+An attendance platform combining facial identification and voice verification workflows.
+
+What it does
+- Supports student enrollment and identity verification workflows.
+- Uses facial embeddings and speaker representations for biometric matching.
+- Supports classroom attendance capture and attendance record management.
+- Provides attendance analytics and CSV export functionality.
+Python FastAPI dlib SVM Resemblyzer PostgreSQL Supabase
+05 — SmartCart
+Customer Segmentation & Recommendation Exploration
+
+Repository →
+
+An unsupervised-learning project that groups customers based on purchasing behaviour to support customer analysis and targeted strategies.
+
+What it does
+- Explores and preprocesses customer transaction data.
+- Applies K-Means clustering to identify customer segments.
+- Uses PCA to explore high-dimensional customer patterns.
+- Presents cluster-level insights through an interactive dashboard.
+Python Pandas Scikit-learn K-Means PCA Streamlit
+04 / HOW I ENGINEER AI SYSTEMS
 ```mermaid
-flowchart LR
-    A[Document] --> B[Classification]
-    B --> C[OCR]
-    B --> D[Image Forensics<br/>ELA · Copy-Move · Blur]
-    C --> E[Integrity Checks<br/>MRZ · Verhoeff]
-    C --> F[Evidence Fusion]
-    D --> F
-    E --> F
-    F --> G[Risk Score + Evidence<br/>for human review]
+flowchart TD
+    A["Problem Definition"] --> B["Data Collection"]
+    B --> C["EDA & Preprocessing"]
+    C --> D["Feature Engineering"]
+    D --> E["Model Development"]
+    E --> F["Evaluation & Error Analysis"]
+    F --> G["API & Application Integration"]
+    G --> H["Testing & Containerization"]
+    H --> I["Deployment & Iteration"]
 ```
+I treat model quality and software quality as connected concerns. A useful AI application needs sensible data handling, meaningful evaluation, clear interfaces, robust failure handling and maintainable code.
+05 / TECHNOLOGY
+<div align="center">LANGUAGES
+<img src="https://skillicons.dev/icons?i=python,cpp,js,postgres&theme=dark" alt="Python, C++, JavaScript and PostgreSQL"/>
+AI / ML / DATA
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="PyTorch, OpenCV and Scikit-learn"/>
+BACKEND / TOOLS
+<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,linux,vscode&theme=dark" alt="FastAPI, Docker, Git, GitHub, Linux and VS Code"/></div><details>
+<summary><strong>View detailed stack</strong></summary>Area	Tools and technologies
+Programming	Python, C++, SQL, JavaScript
+ML / DL	PyTorch, Scikit-learn, NumPy, Pandas
+Vision	OpenCV, EasyOCR, dlib
+NLP / LLM	spaCy, Sentence Transformers, Hugging Face, Groq, LangChain
+Backend	FastAPI, REST APIs
+Data	PostgreSQL, Supabase
+Deployment & workflow	Docker, Git, GitHub, Linux, VS Code, Jupyter
 
-<details>
-<summary><b>Engineering details</b></summary>
 
-- Handles 5 document categories: passports, visas, national IDs, driving licences and travel permits
-- Detects manipulation with Error Level Analysis, ORB + RANSAC copy-move detection and Laplacian variance
-- Validates ICAO 9303 MRZ check digits (7-3-1 weighting) and Aadhaar Verhoeff checksums
-- 179 automated tests covering endpoints, payload limits, path traversal and decompression safety
-- Pilot benchmark: all 20 documents (10 authentic, 10 manipulated) classified correctly. This is a small, controlled set and not a measure of real-world accuracy
+</details>06 / CURRENTLY FOCUSED ON
+Focus	Current direction
+Problem solving	Building DSA foundations in C++
+Applied AI	Strengthening model evaluation and practical ML
+Generative AI	Learning advanced RAG, retrieval and agent workflows
+AI Engineering	Improving API design, testing and deployment practices
+Computer Vision	Exploring robust document and image analysis
 
-</details>
 
----
+07 / CERTIFICATIONS
+Certification	Issuer
+SQL (Advanced)	HackerRank
+Introduction to Artificial Intelligence	Infosys Springboard
+Machine Learning Foundations	Course Certificate
 
-### 📄 ATS Resume Analyzer · Semantic Career Intelligence
 
-`FastAPI` `spaCy` `Sentence Transformers` `Groq Llama 3.1` `Supabase` `WeasyPrint`
-
-```mermaid
-flowchart LR
-    A[PDF / DOCX] --> B[Text Extraction]
-    B --> C{LLM available?}
-    C -- yes --> D[Groq Analysis]
-    C -- no --> E[Rule-based NLP]
-    B --> F[Chunked Embeddings<br/>vs Job Description]
-    D --> G[Weighted Score]
-    E --> G
-    F --> G
-```
-
-<details>
-<summary><b>Engineering details</b></summary>
-
-- Scoring: formatting 20%, keywords 25%, content impact 25%, skill validation 15%, privacy 15%
-- Rolling chunked embeddings (`all-MiniLM-L6-v2`) avoid losing text to truncation
-- Flags skills that are listed but not supported by the experience section
-- Falls back to deterministic extraction when the LLM API is unavailable
-- Supabase JWT auth isolates user history; excess personal information is flagged
-
-</details>
-
----
-
-### 🎓 PresentAI · Biometric Attendance
-
-`FastAPI` `dlib` `SVM` `Resemblyzer` `Supabase`
-
-```mermaid
-flowchart LR
-    A[Camera] --> B[128-d Face Embedding] --> D[Identity Match]
-    C[Microphone] --> E[Voice Embedding] --> D
-    D --> F[(Supabase)] --> G[Analytics + CSV]
-```
-
-<details>
-<summary><b>Engineering details</b></summary>
-
-- QR-code self-enrollment and passwordless FaceID login
-- Marks several students from one classroom snapshot or audio recording
-- Attendance timelines with one-click CSV export
-
-</details>
-
----
-
-### 🏦 CreditWise · Explainable Risk Scoring
-
-`Scikit-learn` `Logistic Regression` `SHAP` `Streamlit`
-
-- Engineered debt-to-income and credit score variance features
-- Shows model confidence and per-applicant SHAP risk drivers instead of a bare yes/no
-
-### 🛒 SmartCart · Customer Intelligence
-
-`Scikit-learn` `K-Means` `PCA` `Streamlit`
-
-- Segments purchase behaviour and links clusters to churn probability and retention actions
-- Surfaces PCA explained variance in the UI for cluster exploration
-
----
-
-## Tech Stack
-
-| Layer | Tools |
-| :--- | :--- |
-| **Languages** | Python · C++ · SQL · JavaScript |
-| **ML / DL** | Scikit-learn · PyTorch · NumPy · Pandas |
-| **Vision** | OpenCV · EasyOCR · dlib |
-| **NLP / GenAI** | spaCy · Sentence Transformers · Hugging Face · LangChain · Groq |
-| **Serving / Data** | FastAPI · Docker · Streamlit · Supabase (PostgreSQL) |
-| **Tooling** | Git · Linux · VS Code · Jupyter |
-
----
-
-## Engineering Principles
-
-- **Baseline first:** earn model complexity with measured improvement
-- **Explain the output:** show evidence and confidence, not only a verdict
-- **Plan for failure:** keep a fallback when an external model or API is down
-- **State the limits:** report what a benchmark does and does not prove
-
----
-
-## Currently Exploring
-
-- Retrieval-Augmented Generation, rerankers and agent loops
-- Containerized inference services with structured validation
-- Stronger evaluation for image tampering and biometric systems
-- Data structures and algorithms in C++
-
----
-
-## Certifications
-
-- **SQL (Advanced)**, HackerRank
-- **Introduction to Artificial Intelligence**, Infosys Springboard
-- **Machine Learning Foundations**, course certificate
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=abhinavbuilds2005&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C9FF&icon_color=7C3AED&text_color=F5F7FA&cache_seconds=1800" height="165" alt="GitHub stats" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=abhinavbuilds2005&layout=compact&hide_border=true&bg_color=0D1117&title_color=00C9FF&text_color=F5F7FA&cache_seconds=1800&hide=jupyter%20notebook" height="165" alt="Top languages" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhinavbuilds2005/abhinavbuilds2005/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhinavbuilds2005/abhinavbuilds2005/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/abhinavbuilds2005/abhinavbuilds2005/output/github-snake-dark.svg" width="100%" />
-</picture>
-
-**Building one intelligent system at a time.**
-
-</div>
+08 / GITHUB ACTIVITY
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=abhinavbuilds2005&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics"/><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavbuilds2005&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages"/><img src="https://streak-stats.demolab.com?user=abhinavbuilds2005&hide_border=true&theme=transparent" alt="GitHub contribution streak"/></div>09 / CONNECT
+I'm interested in collaborating on practical AI/ML projects and exploring internship opportunities in applied machine learning, computer vision and AI engineering.
+- Portfolio: https://coderabhinavanand.netlify.app/
+- LinkedIn: https://linkedin.com/in/abhinav-anand-865926300
+- GitHub: https://github.com/abhinavbuilds2005
+- Email: abhinavanand9996@gmail.com
+<div align="center">Building intelligent systems. Engineering beyond experimentation.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:073B4C,50:101B32,100:080B14&height=75&section=footer" width="100%" alt=""/></div>
