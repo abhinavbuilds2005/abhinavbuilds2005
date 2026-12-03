@@ -1,20 +1,20 @@
 <div align="center">
-  <img src="./neural-banner.svg" width="100%" alt="Abhinav Anand — AI/ML Engineer" />
+  <img src="./assets/hero-transformer.svg" width="100%" alt="Abhinav Anand — AI/ML Systems Engineer" />
   <br /><br />
 
   <p>
-    <a href="https://coderabhinavanand.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-00E5FF?style=for-the-badge&labelColor=0D1117" alt="Portfolio" /></a>
-    <a href="https://linkedin.com/in/abhinav-anand-865926300"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:abhinavanand9996@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-10B981?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://github.com/abhinavbuilds2005"><img src="https://img.shields.io/badge/GitHub-abhinavbuilds2005-38BDF8?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://coderabhinavanand.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-00E5FF?style=for-the-badge&labelColor=0A0F1A" alt="Portfolio" /></a>
+    <a href="https://linkedin.com/in/abhinav-anand-865926300"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0A0F1A&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:abhinavanand9996@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-10B981?style=for-the-badge&labelColor=0A0F1A&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://github.com/abhinavbuilds2005"><img src="https://img.shields.io/badge/GitHub-abhinavbuilds2005-38BDF8?style=for-the-badge&labelColor=0A0F1A&logo=github&logoColor=white" alt="GitHub" /></a>
   </p>
 
   <p>
-    <img src="./whoami-card.svg" width="100%" alt="Abhinav Anand — AI Engineer Telemetry" />
+    <img src="./assets/training-telemetry.svg" width="100%" alt="AI/ML Systems Telemetry & Loss Convergence" />
   </p>
 </div>
 
-<img src="./pulse-divider.svg" width="100%" alt="" />
+<img src="./assets/pulse-divider.svg" width="100%" alt="" />
 
 ## ⚡ Engineering Profile
 
@@ -30,7 +30,7 @@ I am a **B.Tech CSE (AI & ML)** undergraduate at **Lovely Professional Universit
 | **Applied ML & Explainability** | Logistic Regression, K-Means, PCA, custom feature pipelines, SHAP attribution | Real-time risk scoring dashboards, segment-level churn analytics |
 | **AI Infrastructure** | Automated API & security testing, input sanitization, schema validation | FastAPI microservices, Docker containers, Supabase (PostgreSQL), CI/CD |
 
-<img src="./pulse-divider.svg" width="100%" alt="" />
+<img src="./assets/pulse-divider.svg" width="100%" alt="" />
 
 ## 🚀 Featured Production AI Systems
 
@@ -40,7 +40,7 @@ I am a **B.Tech CSE (AI & ML)** undergraduate at **Lovely Professional Universit
 End-to-end forensic verification engine that classifies identity documents across 5 categories (Passports, Visas, National IDs, Driving Licences, Travel Permits) and detects digital tampering with calibrated risk scoring.
 
 <p align="center">
-  <img src="./docushield-arch.svg" width="100%" alt="DocuShield AI Multimodal Architecture" />
+  <img src="./assets/docushield-arch.svg" width="100%" alt="DocuShield AI Multimodal Architecture" />
 </p>
 
 <details>
@@ -120,11 +120,9 @@ Unsupervised customer intelligence platform that clusters purchasing behavior to
 
 </details>
 
-<img src="./pulse-divider.svg" width="100%" alt="" />
+<img src="./assets/pulse-divider.svg" width="100%" alt="" />
 
 ## ⚙️ Production AI Architecture Pattern
-
-Every system I ship follows a reproducible engineering lifecycle—prioritizing data validation, measurable evaluation, and fault-tolerant serving:
 
 ```mermaid
 flowchart LR
@@ -135,7 +133,7 @@ flowchart LR
     E --> F["Deterministic Fallbacks & Logs"]
 ```
 
-<img src="./pulse-divider.svg" width="100%" alt="" />
+<img src="./assets/pulse-divider.svg" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -147,44 +145,15 @@ backend_and_db: [FastAPI, Supabase (PostgreSQL), Docker, Streamlit, REST APIs]
 tooling:        [Git, GitHub, Linux/Bash, VS Code, Pytest]
 ```
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00E5FF" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-0D1117?style=flat-square&logo=cplusplus&logoColor=00E5FF" alt="C++" />
-  <img src="https://img.shields.io/badge/PyTorch-0D1117?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/OpenCV-0D1117?style=flat-square&logo=opencv&logoColor=10B981" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-</p>
+<img src="./assets/pulse-divider.svg" width="100%" alt="" />
 
-<img src="./pulse-divider.svg" width="100%" alt="" />
+## 📊 Live Self-Hosted GitHub Telemetry
 
-## 🔬 Active R&D Focus
-
-- **Inference & Microservices:** Building containerized, async FastAPI inference backends with strict Pydantic contracts and automated test coverage.
-- **Multimodal Forensics:** Expanding image tampering detection and multi-signal biometric authentication reliability.
-- **Advanced RAG & Agents:** Implementing hybrid retrieval, cross-encoder rerankers, and fault-tolerant tool-use loops.
-- **Algorithmic Efficiency:** Daily Data Structures & Algorithms optimization in C++.
-
-<img src="./pulse-divider.svg" width="100%" alt="" />
-
-## 📜 Certifications
-
-| Certification | Authority | Status |
-| :--- | :--- | :--- |
-| **SQL (Advanced)** | HackerRank | Verified |
-| **Introduction to Artificial Intelligence** | Infosys Springboard | Verified |
-| **Machine Learning Foundations** | Course Certification | Verified |
-
-<img src="./pulse-divider.svg" width="100%" alt="" />
-
-## 📊 GitHub Telemetry
+> Auto-updated every 12 hours via GitHub Actions (`scripts/update_stats.py`) — zero broken third-party widgets.
 
 <div align="center">
   <p>
-    <img src="https://github-stats-extended.vercel.app/api?username=abhinavbuilds2005&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=10B981&text_color=E6EDF3&cache_seconds=1800" height="165" alt="Abhinav's GitHub Stats" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=abhinavbuilds2005&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6EDF3&cache_seconds=1800&hide=jupyter%20notebook" height="165" alt="Abhinav's Top Languages" />
+    <img src="./assets/live-stats.svg" width="100%" alt="Live GitHub Telemetry" />
   </p>
 
   <picture>
@@ -194,14 +163,14 @@ tooling:        [Git, GitHub, Linux/Bash, VS Code, Pytest]
   </picture>
 </div>
 
-<img src="./pulse-divider.svg" width="100%" alt="" />
+<img src="./assets/pulse-divider.svg" width="100%" alt="" />
 
 ## 🤝 Open to Opportunities
 
 Actively looking for **AI/ML Engineering Internships**, **Applied Computer Vision / GenAI roles**, and high-impact open-source collaborations.
 
 <div align="center">
-  <a href="https://coderabhinavanand.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-coderabhinavanand.netlify.app-00E5FF?style=for-the-badge&labelColor=0D1117" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/abhinav-anand-865926300"><img src="https://img.shields.io/badge/LinkedIn-Abhinav_Anand-0A66C2?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:abhinavanand9996@gmail.com"><img src="https://img.shields.io/badge/Email-abhinavanand9996@gmail.com-10B981?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://coderabhinavanand.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-coderabhinavanand.netlify.app-00E5FF?style=for-the-badge&labelColor=0A0F1A" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/abhinav-anand-865926300"><img src="https://img.shields.io/badge/LinkedIn-Abhinav_Anand-0A66C2?style=for-the-badge&labelColor=0A0F1A&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:abhinavanand9996@gmail.com"><img src="https://img.shields.io/badge/Email-abhinavanand9996@gmail.com-10B981?style=for-the-badge&labelColor=0A0F1A&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>

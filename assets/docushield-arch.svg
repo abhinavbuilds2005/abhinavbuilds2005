@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080F" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <linearGradient id="cyanPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <style>
+      .hdr { font: 700 12px 'Fira Code', ui-monospace, monospace; fill: #00E5FF; letter-spacing: 1px; }
+      .box { fill: #0F172A; stroke: #1E293B; stroke-width: 1.5; }
+      .box-accent { fill: #0A0F1A; stroke: #00E5FF; stroke-width: 1.5; }
+      .box-out { fill: #0A0F1A; stroke: #10B981; stroke-width: 1.5; }
+      .lbl { font: 700 12px 'Segoe UI', system-ui, sans-serif; fill: #F8FAFC; }
+      .sub { font: 400 10px 'Fira Code', ui-monospace, monospace; fill: #94A3B8; }
+      .track { stroke: #1E293B; stroke-width: 1.8; fill: none; }
+      .flow { stroke: url(#cyanPulse); stroke-width: 2.4; fill: none; stroke-dasharray: 24 180; animation: run 2.6s linear infinite; filter: url(#glow); }
+      .f2 { animation-delay: -0.9s; }
+      .f3 { animation-delay: -1.8s; }
+      .dot { fill: #10B981; animation: pulse 2s ease-in-out infinite; }
+      @keyframes run { 0% { stroke-dashoffset: 204; } 100% { stroke-dashoffset: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="960" height="260" rx="12" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5" />
+  <circle cx="28" cy="24" r="4" class="dot" />
+  <text x="40" y="28" class="hdr">DOCUSHIELD AI // MULTIMODAL FORENSIC PIPELINE</text>
+
+  <path class="track" d="M192,140 C235,140 235,75 280,75" />
+  <path class="track" d="M192,140 L280,140" />
+  <path class="track" d="M192,140 C235,140 235,205 280,205" />
+  <path class="track" d="M500,75 C545,75 545,140 595,140" />
+  <path class="track" d="M500,140 L595,140" />
+  <path class="track" d="M500,205 C545,205 545,140 595,140" />
+  <path class="track" d="M765,140 L810,140" />
+
+  <path class="flow" d="M192,140 C235,140 235,75 280,75" />
+  <path class="flow f2" d="M192,140 L280,140" />
+  <path class="flow f3" d="M192,140 C235,140 235,205 280,205" />
+  <path class="flow f2" d="M500,75 C545,75 545,140 595,140" />
+  <path class="flow f3" d="M500,140 L595,140" />
+  <path class="flow" d="M500,205 C545,205 545,140 595,140" />
+  <path class="flow" d="M765,140 L810,140" />
+
+  <rect x="32" y="102" width="160" height="76" rx="8" class="box-accent" />
+  <text x="112" y="132" text-anchor="middle" class="lbl">Document Intake</text>
+  <text x="112" y="150" text-anchor="middle" class="sub">FastAPI · 5 ID Types</text>
+  <text x="112" y="164" text-anchor="middle" class="sub">Boundary Guards</text>
+
+  <rect x="280" y="48" width="220" height="54" rx="8" class="box" />
+  <text x="390" y="72" text-anchor="middle" class="lbl">Image Forensics</text>
+  <text x="390" y="88" text-anchor="middle" class="sub">ELA · ORB+RANSAC · Blur</text>
+
+  <rect x="280" y="113" width="220" height="54" rx="8" class="box" />
+  <text x="390" y="137" text-anchor="middle" class="lbl">OCR &amp; Checksums</text>
+  <text x="390" y="153" text-anchor="middle" class="sub">EasyOCR · MRZ · Verhoeff</text>
+
+  <rect x="280" y="178" width="220" height="54" rx="8" class="box" />
+  <text x="390" y="202" text-anchor="middle" class="lbl">Identity Integrity</text>
+  <text x="390" y="218" text-anchor="middle" class="sub">Cross-Field Validation</text>
+
+  <rect x="595" y="102" width="170" height="76" rx="8" class="box-accent" />
+  <text x="680" y="132" text-anchor="middle" class="lbl">Evidence Fusion</text>
+  <text x="680" y="150" text-anchor="middle" class="sub">Hierarchical Risk</text>
+  <text x="680" y="164" text-anchor="middle" class="sub">Calibration</text>
+
+  <rect x="810" y="102" width="118" height="76" rx="8" class="box-out" />
+  <text x="869" y="132" text-anchor="middle" class="lbl">Audit JSON</text>
+  <text x="869" y="150" text-anchor="middle" class="sub">Risk Score</text>
+  <text x="869" y="164" text-anchor="middle" class="sub">179 Tests</text>
+</svg>
